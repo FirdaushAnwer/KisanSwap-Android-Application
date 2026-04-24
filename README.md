@@ -1,4 +1,4 @@
-# KisanSwap14
+# KisanSwap
 
 KisanSwap14 is a Kotlin Android app for Karnataka farmers, built with Jetpack Compose.
 It combines practical farm workflows with AI-assisted crop analysis and local market context.
